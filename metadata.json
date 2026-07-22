@@ -1,0 +1,6 @@
+{
+  "name": "Real Estate Project Portal",
+  "description": "Bilingual real estate investment marketplace MVP for browsing projects, submitting listings, and admin review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
